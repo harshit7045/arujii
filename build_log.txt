@@ -1,0 +1,383 @@
+
+> aruji@0.1.0 build
+> next build
+
+ΓÜá Warning: Next.js inferred your workspace root, but it may not be correct.
+ We detected multiple lockfiles and selected the directory of C:\Users\harshit\Desktop\ambanax websites\amba\package-lock.json as the root directory.
+ To silence this warning, set `turbopack.root` in your Next.js config, or consider removing one of the lockfiles if it's not needed.
+   See https://nextjs.org/docs/app/api-reference/config/next-config-js/turbopack#root-directory for more information.
+ Detected additional lockfiles: 
+   * C:\Users\harshit\Desktop\ambanax websites\amba\aruji\package-lock.json
+
+Γû▓ Next.js 16.1.1 (Turbopack)
+
+  Creating an optimized production build ...
+
+> Build error occurred
+Error: Turbopack build failed with 15 errors:
+./aruji/app/page.tsx:2:1
+Module not found: Can't resolve '@/components/layout/footer'
+  1 | import { Header } from "@/components/layout/header"
+> 2 | import { Footer } from "@/components/layout/footer"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  3 | import { Hero } from "@/components/sections/hero"
+  4 | import { Vision } from "@/components/sections/vision"
+  5 |
+
+Import map: aliased to relative './src/components/layout/footer' inside of [project]/aruji
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./aruji/app/products/page.tsx:4:1
+Module not found: Can't resolve '@/components/layout/footer'
+  2 |
+  3 | import { Header } from "@/components/layout/header"
+> 4 | import { Footer } from "@/components/layout/footer"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import { Container } from "@/components/ui/container"
+  6 | import { AnimatedButton } from "@/components/ui/animated-button"
+  7 | import { GradientText } from "@/components/ui/gradient-text"
+
+Import map: aliased to relative './src/components/layout/footer' inside of [project]/aruji
+
+
+Import traces:
+  Client Component Browser:
+    ./aruji/app/products/page.tsx [Client Component Browser]
+    ./aruji/app/products/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./aruji/app/products/page.tsx [Client Component SSR]
+    ./aruji/app/products/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./aruji/app/team/page.tsx:4:1
+Module not found: Can't resolve '@/components/layout/footer'
+  2 |
+  3 | import { Header } from "@/components/layout/header"
+> 4 | import { Footer } from "@/components/layout/footer"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import { Container } from "@/components/ui/container"
+  6 | import { Card } from "@/components/ui/card"
+  7 | import { GradientText } from "@/components/ui/gradient-text"
+
+Import map: aliased to relative './src/components/layout/footer' inside of [project]/aruji
+
+
+Import traces:
+  Client Component Browser:
+    ./aruji/app/team/page.tsx [Client Component Browser]
+    ./aruji/app/team/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./aruji/app/team/page.tsx [Client Component SSR]
+    ./aruji/app/team/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./aruji/app/page.tsx:1:1
+Module not found: Can't resolve '@/components/layout/header'
+> 1 | import { Header } from "@/components/layout/header"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  2 | import { Footer } from "@/components/layout/footer"
+  3 | import { Hero } from "@/components/sections/hero"
+  4 | import { Vision } from "@/components/sections/vision"
+
+Import map: aliased to relative './src/components/layout/header' inside of [project]/aruji
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./aruji/app/products/page.tsx:3:1
+Module not found: Can't resolve '@/components/layout/header'
+  1 | "use client"
+  2 |
+> 3 | import { Header } from "@/components/layout/header"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 | import { Footer } from "@/components/layout/footer"
+  5 | import { Container } from "@/components/ui/container"
+  6 | import { AnimatedButton } from "@/components/ui/animated-button"
+
+Import map: aliased to relative './src/components/layout/header' inside of [project]/aruji
+
+
+Import traces:
+  Client Component Browser:
+    ./aruji/app/products/page.tsx [Client Component Browser]
+    ./aruji/app/products/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./aruji/app/products/page.tsx [Client Component SSR]
+    ./aruji/app/products/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./aruji/app/team/page.tsx:3:1
+Module not found: Can't resolve '@/components/layout/header'
+  1 | "use client"
+  2 |
+> 3 | import { Header } from "@/components/layout/header"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 | import { Footer } from "@/components/layout/footer"
+  5 | import { Container } from "@/components/ui/container"
+  6 | import { Card } from "@/components/ui/card"
+
+Import map: aliased to relative './src/components/layout/header' inside of [project]/aruji
+
+
+Import traces:
+  Client Component Browser:
+    ./aruji/app/team/page.tsx [Client Component Browser]
+    ./aruji/app/team/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./aruji/app/team/page.tsx [Client Component SSR]
+    ./aruji/app/team/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./aruji/app/page.tsx:3:1
+Module not found: Can't resolve '@/components/sections/hero'
+  1 | import { Header } from "@/components/layout/header"
+  2 | import { Footer } from "@/components/layout/footer"
+> 3 | import { Hero } from "@/components/sections/hero"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 | import { Vision } from "@/components/sections/vision"
+  5 |
+  6 | export default function Home() {
+
+Import map: aliased to relative './src/components/sections/hero' inside of [project]/aruji
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./aruji/app/page.tsx:4:1
+Module not found: Can't resolve '@/components/sections/vision'
+  2 | import { Footer } from "@/components/layout/footer"
+  3 | import { Hero } from "@/components/sections/hero"
+> 4 | import { Vision } from "@/components/sections/vision"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 |
+  6 | export default function Home() {
+  7 |     return (
+
+Import map: aliased to relative './src/components/sections/vision' inside of [project]/aruji
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./aruji/app/products/page.tsx:6:1
+Module not found: Can't resolve '@/components/ui/animated-button'
+  4 | import { Footer } from "@/components/layout/footer"
+  5 | import { Container } from "@/components/ui/container"
+> 6 | import { AnimatedButton } from "@/components/ui/animated-button"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 | import { GradientText } from "@/components/ui/gradient-text"
+  8 | import { Particles, GradientOrb } from "@/components/ui/floating-elements"
+  9 | import { Ambulance, Scan, Activity, Network, CheckCircle2, ArrowRight } from "lucide-react" // Icons
+
+Import map: aliased to relative './src/components/ui/animated-button' inside of [project]/aruji
+
+
+Import traces:
+  Client Component Browser:
+    ./aruji/app/products/page.tsx [Client Component Browser]
+    ./aruji/app/products/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./aruji/app/products/page.tsx [Client Component SSR]
+    ./aruji/app/products/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./aruji/app/team/page.tsx:6:1
+Module not found: Can't resolve '@/components/ui/card'
+  4 | import { Footer } from "@/components/layout/footer"
+  5 | import { Container } from "@/components/ui/container"
+> 6 | import { Card } from "@/components/ui/card"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 | import { GradientText } from "@/components/ui/gradient-text"
+  8 | import { motion } from "framer-motion"
+  9 | import { User, Linkedin, Twitter } from "lucide-react"
+
+Import map: aliased to relative './src/components/ui/card' inside of [project]/aruji
+
+
+Import traces:
+  Client Component Browser:
+    ./aruji/app/team/page.tsx [Client Component Browser]
+    ./aruji/app/team/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./aruji/app/team/page.tsx [Client Component SSR]
+    ./aruji/app/team/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./aruji/app/products/page.tsx:5:1
+Module not found: Can't resolve '@/components/ui/container'
+  3 | import { Header } from "@/components/layout/header"
+  4 | import { Footer } from "@/components/layout/footer"
+> 5 | import { Container } from "@/components/ui/container"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 | import { AnimatedButton } from "@/components/ui/animated-button"
+  7 | import { GradientText } from "@/components/ui/gradient-text"
+  8 | import { Particles, GradientOrb } from "@/components/ui/floating-elements"
+
+Import map: aliased to relative './src/components/ui/container' inside of [project]/aruji
+
+
+Import traces:
+  Client Component Browser:
+    ./aruji/app/products/page.tsx [Client Component Browser]
+    ./aruji/app/products/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./aruji/app/products/page.tsx [Client Component SSR]
+    ./aruji/app/products/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./aruji/app/team/page.tsx:5:1
+Module not found: Can't resolve '@/components/ui/container'
+  3 | import { Header } from "@/components/layout/header"
+  4 | import { Footer } from "@/components/layout/footer"
+> 5 | import { Container } from "@/components/ui/container"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 | import { Card } from "@/components/ui/card"
+  7 | import { GradientText } from "@/components/ui/gradient-text"
+  8 | import { motion } from "framer-motion"
+
+Import map: aliased to relative './src/components/ui/container' inside of [project]/aruji
+
+
+Import traces:
+  Client Component Browser:
+    ./aruji/app/team/page.tsx [Client Component Browser]
+    ./aruji/app/team/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./aruji/app/team/page.tsx [Client Component SSR]
+    ./aruji/app/team/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./aruji/app/products/page.tsx:8:1
+Module not found: Can't resolve '@/components/ui/floating-elements'
+   6 | import { AnimatedButton } from "@/components/ui/animated-button"
+   7 | import { GradientText } from "@/components/ui/gradient-text"
+>  8 | import { Particles, GradientOrb } from "@/components/ui/floating-elements"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   9 | import { Ambulance, Scan, Activity, Network, CheckCircle2, ArrowRight } from "lucide-react" // Icons
+  10 | import Image from "next/image"
+  11 | import { motion } from "framer-motion"
+
+Import map: aliased to relative './src/components/ui/floating-elements' inside of [project]/aruji
+
+
+Import traces:
+  Client Component Browser:
+    ./aruji/app/products/page.tsx [Client Component Browser]
+    ./aruji/app/products/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./aruji/app/products/page.tsx [Client Component SSR]
+    ./aruji/app/products/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./aruji/app/products/page.tsx:7:1
+Module not found: Can't resolve '@/components/ui/gradient-text'
+   5 | import { Container } from "@/components/ui/container"
+   6 | import { AnimatedButton } from "@/components/ui/animated-button"
+>  7 | import { GradientText } from "@/components/ui/gradient-text"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   8 | import { Particles, GradientOrb } from "@/components/ui/floating-elements"
+   9 | import { Ambulance, Scan, Activity, Network, CheckCircle2, ArrowRight } from "lucide-react" // Icons
+  10 | import Image from "next/image"
+
+Import map: aliased to relative './src/components/ui/gradient-text' inside of [project]/aruji
+
+
+Import traces:
+  Client Component Browser:
+    ./aruji/app/products/page.tsx [Client Component Browser]
+    ./aruji/app/products/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./aruji/app/products/page.tsx [Client Component SSR]
+    ./aruji/app/products/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./aruji/app/team/page.tsx:7:1
+Module not found: Can't resolve '@/components/ui/gradient-text'
+   5 | import { Container } from "@/components/ui/container"
+   6 | import { Card } from "@/components/ui/card"
+>  7 | import { GradientText } from "@/components/ui/gradient-text"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   8 | import { motion } from "framer-motion"
+   9 | import { User, Linkedin, Twitter } from "lucide-react"
+  10 |
+
+Import map: aliased to relative './src/components/ui/gradient-text' inside of [project]/aruji
+
+
+Import traces:
+  Client Component Browser:
+    ./aruji/app/team/page.tsx [Client Component Browser]
+    ./aruji/app/team/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./aruji/app/team/page.tsx [Client Component SSR]
+    ./aruji/app/team/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+    at <unknown> (./aruji/app/page.tsx:2:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./aruji/app/products/page.tsx:4:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./aruji/app/team/page.tsx:4:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./aruji/app/page.tsx:1:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./aruji/app/products/page.tsx:3:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./aruji/app/team/page.tsx:3:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./aruji/app/page.tsx:3:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./aruji/app/page.tsx:4:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./aruji/app/products/page.tsx:6:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./aruji/app/team/page.tsx:6:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./aruji/app/products/page.tsx:5:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./aruji/app/team/page.tsx:5:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./aruji/app/products/page.tsx:8:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./aruji/app/products/page.tsx:7:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./aruji/app/team/page.tsx:7:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
