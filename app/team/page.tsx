@@ -14,7 +14,7 @@ const teamMembers = [
         name: "Ghanashyam Malakar",
         role: "Director",
         bio: "Retired Director, Govt of Assam. Worked as Council Head in Bodoland. Served 30 years in Assam Government.",
-        image: "/images/team/member-4.jpg",
+        image: "/images/team/g.jpeg",
         gradient: "linear-gradient(135deg, #3B82F6 0%, #2563EB 100%)",
         linkedin: "#"
     },
@@ -27,10 +27,10 @@ const teamMembers = [
         linkedin: "https://www.linkedin.com/in/dr-chandana-malakar-214ab835a/?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app"
     },
     {
-        name: "Mr Hitesh Gupta",
+        name: "Hitesh Gupta",
         role: "Chief Technical Officer",
-        bio: "PhD at IIT Delhi with Research on Thermal Modelling. MTech from IIT Roorkee. Developed Cryosurgery Models, Biopsy Tool Design, Patient focused Healthcare Technologies.",
-        image: "/images/team/hi.jpg",
+        bio: "PhD at IIT Delhi",
+        image: "/images/team/diatix.png",
         gradient: "linear-gradient(135deg, #006D5B 0%, #005C4B 100%)",
         linkedin: "#"
     },
