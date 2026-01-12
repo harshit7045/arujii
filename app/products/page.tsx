@@ -220,7 +220,7 @@ export default function ProductsPage() {
                                                             Coming Soon
                                                         </AnimatedButton>
                                                     ) : service.id === 'ambanax-aggregator' ? (
-                                                        <Link href="https://amba-murex.vercel.app/" target="_blank" rel="noopener noreferrer" passHref>
+                                                        <Link href="https://ambanax.arujiihealthcaresolutions.com/" target="_blank" rel="noopener noreferrer" passHref>
                                                             <AnimatedButton variant="ghost" size="lg" className="group">
                                                                 Learn More <ArrowRight className="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" />
                                                             </AnimatedButton>
